@@ -1,0 +1,11 @@
+# Apps by Hau Ha Cong
+
+> iPhone and iPad apps by Hau Ha Cong, an independent developer: Tiny Steps, Dekita!, Clay Count, Tankful, Half Point Grader, Carry the Load and Seed of Hope. No ads, no tracking.
+
+- [Tiny Steps: Toddler Routines](https://hauhc93.github.io/tinysteps/): Picture routines that children aged 2–6 follow on their own, read aloud by a child-voice buddy, with a gentle timer and stars. App Store: https://apps.apple.com/us/app/id6835329488
+- [Dekita! Jump Rope & PE Coach](https://hauhc93.github.io/dekita/): Helps children aged 5–10 practise jump rope, running and the back hip circle. The AI counts jumps and points out one thing to fix. App Store: https://apps.apple.com/us/app/id6835828874
+- [Clay Count: Preschool Math](https://hauhc93.github.io/claycount/): A math game in clay for children aged 3–5: counting, adding, comparing, shapes and patterns in short spoken lessons. App Store: https://apps.apple.com/us/app/id6836623294
+- [Tankful: Gas Mileage & MPG](https://hauhc93.github.io/tankful/): A simple fuel log that shows your real MPG every tank and warns you when your car starts using more fuel. App Store: https://apps.apple.com/us/app/id6839511259
+- [Half Point Grader](https://hauhc93.github.io/halfpointgrader/): A fast grade chart for teachers, with free half and quarter points and no ads. App Store: https://apps.apple.com/us/app/id6842780333
+- [Carry the Load: Caregiver Log](https://hauhc93.github.io/carrytheload/): A care log for the sibling who looks after an aging parent: hours, tasks and costs, with a weekly summary for the family. App Store: https://apps.apple.com/us/app/id6846920907
+- [Seed of Hope: Tiny Self-Care](https://hauhc93.github.io/seedofhope/): A gentle self-care app for hard days: one tiny step a day, a mood check-in and a short journal. No streaks. App Store: https://apps.apple.com/us/app/id6825209528
